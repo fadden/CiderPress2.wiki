@@ -1,26 +1,51 @@
-# Timeline of planned features #
+# Future Features #
 
-## v1.0 ##
+## Ideas for v1.1 ##
 
-- GUI: drag & drop, copy & paste.
-- GUI: find file by name.
-- CLI: basic partition save/replace.
-- Lots and lots of file converters.
-- Documentation.
+Disk/archive support:
+- Support StuffIt (vintage) archives.
+- Edit partition names / types (e.g. APM).
+- Edit ZIP file comments as metadata.
 
-## v1.1 ##
+File converters:
+- Apple IIgs icon file to bitmap grid.
+- Bitmap font to bitmap grid.
+- Applesoft shape tables to bitmap grid.
+- Import Merlin source code.
 
-- Create new multi-part hard drive image (CFFA, APM).
+Application:
+- Create multi-part hard drive images (CFFA, APM).
 - Cassette tape WAV importer.
+
+GUI application:
+- Improve "find file" feature.
 - ASCII chart (from SourceGen).
 - File slicer / concatenator tool (from SourceGen).
-- StuffIt (vintage) archives.
 
-## v?.? ##
+## Ideas for Someday ##
 
-- BinSCII decoding.
-- Graphical volume usage display.
+Disk/archive support:
+- Support DDD / DDD Pro.
+- MOOF disk images.
+
+Application:
+- File entry sorting.
+- Search file contents.
+- Multi-disk search, by name and by file contents.
+- File-by-file comparison of archive contents.
+- File "fingerprinting" (e.g. generate list of CRCs of each fork).
+- Zero out unused blocks, scrub unused directory entries.
 - Nibble track editor.
-- Directory sorting.
-- File content search.
-- Unused block zeroing.
+
+CLI application:
+- Support half/quarter tracks and 524-byte sectors in read/write commands.
+- Add sector skew option for sector read/write commands.
+- Provide a way to set the DOS version number when formatting a 5.25" disk.
+- Add resource fork manipulation commands (rez/derez).
+
+GUI application:
+- Add "back stack" navigation, to make it easier to move through complex archives.
+- BinSCII decoding.
+- Graphical display of volume usage.
+- Nibble disk image graphical display.
+- Drag & drop file viewer contents.
