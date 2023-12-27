@@ -15,7 +15,7 @@ File converters:
 
 Application:
 - Create multi-part hard drive images (CFFA, APM).
-- Cassette tape WAV importer.
+- Apple II cassette tape WAV importer.
 
 GUI application:
 - Improve "find file" feature.
@@ -29,7 +29,7 @@ Disk/archive support:
 - MOOF disk images.
 
 Application:
-- File entry sorting.
+- File entry sorting (for file archives and unsorted filesystems).
 - Search file contents.
 - Multi-disk search, by name and by file contents.
 - File-by-file comparison of archive contents.
@@ -46,6 +46,6 @@ CLI application:
 GUI application:
 - Add "back stack" navigation, to make it easier to move through complex archives.
 - BinSCII decoding.
-- Graphical display of volume usage.
+- Graphical display of disk volume usage; sector editor shows file ownership.
 - Nibble disk image graphical display.
 - Drag & drop file viewer contents.
