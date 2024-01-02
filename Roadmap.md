@@ -21,6 +21,7 @@ GUI application:
 - Improve "find file" feature.
 - ASCII chart (from SourceGen).
 - File slicer / concatenator tool (from SourceGen).
+- Dark mode.
 
 ## Ideas for Someday ##
 
