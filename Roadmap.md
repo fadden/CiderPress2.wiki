@@ -28,6 +28,7 @@ GUI application:
 Disk/archive support:
 - Support DDD / DDD Pro.
 - MOOF disk images.
+- Auto-detect viruses (Elk Cloner, etc).
 
 Application:
 - File entry sorting (for file archives and unsorted filesystems).
