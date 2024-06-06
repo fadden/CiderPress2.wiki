@@ -9,9 +9,7 @@ Disk/archive support:
 
 File converters:
 - Apple IIgs icon file to bitmap grid.
-- Bitmap font to bitmap grid.
 - Applesoft shape tables to bitmap grid.
-- Import Merlin source code.
 
 Application:
 - Create multi-part hard drive images (CFFA, APM).
