@@ -7,10 +7,6 @@ Disk/archive support:
 - Edit partition names / types (e.g. APM).
 - Edit ZIP file comments as metadata.
 
-File converters:
-- Apple IIgs icon file to bitmap grid.
-- Applesoft shape tables to bitmap grid.
-
 Application:
 - Create multi-part hard drive images (CFFA, APM).
 - Apple II cassette tape WAV importer.
