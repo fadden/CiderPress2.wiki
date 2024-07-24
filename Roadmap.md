@@ -23,6 +23,7 @@ Disk/archive support:
 - Support DDD / DDD Pro.
 - MOOF disk images.
 - Auto-detect viruses (Elk Cloner, etc).
+- Support Lisa filesystems: LisaMonitor, Lisa OS v1/v2/v3
 
 Application:
 - File entry sorting (for file archives and unsorted filesystems).
