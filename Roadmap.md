@@ -3,7 +3,6 @@
 ## Ideas for v1.1 ##
 
 Disk/archive support:
-- Support StuffIt (vintage) archives.
 - Edit partition names / types (e.g. APM).
 - Edit ZIP file comments as metadata.
 
@@ -20,6 +19,7 @@ GUI application:
 ## Ideas for Someday ##
 
 Disk/archive support:
+- Support StuffIt (vintage) archives.
 - Support DDD / DDD Pro.
 - MOOF disk images.
 - Auto-detect viruses (Elk Cloner, etc).
