@@ -8,7 +8,6 @@ Disk/archive support:
 
 Application:
 - Create multi-part hard drive images (CFFA, APM).
-- Apple II cassette tape WAV importer.
 
 GUI application:
 - Improve "find file" feature.
