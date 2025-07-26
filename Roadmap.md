@@ -1,6 +1,6 @@
 # Future Features #
 
-## Ideas for v1.1 ##
+## Ideas for v1.x ##
 
 Disk/archive support:
 - Edit partition names / types (e.g. APM).
