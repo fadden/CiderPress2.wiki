@@ -21,7 +21,6 @@ Disk/archive support:
 - Support StuffIt (vintage) archives.
 - Support DDD / DDD Pro.
 - MOOF disk images.
-- DART disk images.
 - Auto-detect viruses (Elk Cloner, etc).
 - Support Lisa filesystems: LisaMonitor, Lisa OS v1/v2/v3
 
@@ -42,7 +41,6 @@ CLI application:
 
 GUI application:
 - Add "back stack" navigation, to make it easier to move through complex archives.
-- BinSCII decoding.
 - Graphical display of disk volume usage; sector editor shows file ownership.
 - Nibble disk image graphical display.
 - Drag & drop file viewer contents.
