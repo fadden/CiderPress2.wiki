@@ -5,6 +5,7 @@
 Disk/archive support:
 - Edit partition names / types (e.g. APM).
 - Edit ZIP file comments as metadata.
+- Full support for MFS.
 
 Application:
 - Create multi-part hard drive images (CFFA, APM).
