@@ -21,7 +21,6 @@ GUI application:
 Disk/archive support:
 - Support StuffIt (vintage) archives.
 - Support DDD / DDD Pro.
-- MOOF disk images.
 - Auto-detect viruses (Elk Cloner, etc).
 - Support Lisa filesystems: LisaMonitor, Lisa OS v1/v2/v3
 
