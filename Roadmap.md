@@ -12,9 +12,9 @@ Application:
 
 GUI application:
 - Improve "find file" feature.
-- ASCII chart (from SourceGen).
+- ~ASCII chart (from SourceGen).~
 - File slicer / concatenator tool (from SourceGen).
-- Dark mode.
+- ~Dark mode.~
 
 ## Ideas for Someday ##
 
@@ -40,7 +40,7 @@ CLI application:
 - Add resource fork manipulation commands (rez/derez).
 
 GUI application:
-- Add "back stack" navigation, to make it easier to move through complex archives.
+- ~Add "back stack" navigation, to make it easier to move through complex archives.~
 - Graphical display of disk volume usage; sector editor shows file ownership.
 - Nibble disk image graphical display.
 - Drag & drop file viewer contents.
